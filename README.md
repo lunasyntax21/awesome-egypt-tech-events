@@ -109,6 +109,7 @@ Sites and venues to regularly check for new events in Egypt:
 - [IEEE Egypt](https://egypt.ieeeregion8.org) — IEEE student chapter events
 - [RiseUp](https://riseup.co) — Startup & innovation events
 - [Cairo ICT](https://cairoict.com) — Egypt's largest annual tech conference
+- [Hackathoniyat](https://hackathoniyat.pages.dev) — Every open hackathon and programming competition in Egypt in one place, sorted by nearest application deadline, with prizes, fees and registration links. Updated daily.
 
 ---
 
